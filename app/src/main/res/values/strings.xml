@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">DeteksiPenyakit</string>
+    <string name="masukkan_gambar_dengan_kamera">Ambil gambar dengan kamera</string>
+    <string name="ikon_tanaman_utama">Ikon Tanaman Utama</string>
+    <string name="terdeteksi">Terdeteksi:</string>
+    <string name="nama_penyakit_atau_hama">Nama Penyakit/Hama</string>
+    <string name="lihat_detail">Lihat Detail</string>
+    <string name="gambar_tanaman_terdeteksi">Gambar Tanaman yang Terdeteksi</string>
+    <string name="nama_penyakit_atau_hama_detail">Nama Penyakit/Hama</string>
+    <string name="gejala">Gejala</string>
+    <string name="deskripsi_gejala_panjang">Deskripsi lengkap mengenai gejala penyakit atau hama pada tanaman.</string>
+    <string name="penanganan_kimiawi">Penanganan Kimiawi</string>
+    <string name="deskripsi_penanganan_kimiawi_panjang">Informasi mengenai metode penanganan menggunakan bahan kimia, jenis-jenis pestisida/fungisida yang direkomendasikan, dan cara penggunaannya.</string>
+    <string name="penanganan_hayati">Penanganan Hayati</string>
+    <string name="deskripsi_penanganan_hayati_panjang">Informasi mengenai metode penanganan menggunakan agen hayati seperti bakteri, jamur, atau serangga bermanfaat, serta cara penggunaannya.</string>
+    <string name="bantuan">Cara Penggunakan Aplikasi</string>
+    <string name="langkah_1_bantuan_detail">Ambil gambar tanaman yang akan dideteksi.</string>
+    <string name="langkah_2_bantuan_detail">Tunggu hingga hasil deteksi keluar.</string>
+    <string name="langkah_3_bantuan_detail">Klik hasil deteksi untuk melihat gejala dan penanganan.</string>
+    <string name="ikon_langkah_1">Ikon Langkah 1 (Kamera)</string>
+    <string name="ikon_langkah_2">Ikon Langkah 2 (Pencarian/Analisis)</string>
+    <string name="ikon_langkah_3">Ikon Langkah 3 (Informasi)</string>
+</resources>

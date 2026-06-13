@@ -1,0 +1,10 @@
+0 Bintik daun jagung
+1 Bulai
+2 Busuk pelepah jagung
+3 Hawar daun jagung
+4 Karat Daun Jagung
+5 Hawar Bakteri pada padi
+6 Wereng coklat
+7 Busuk pelepah padi
+8 Blast
+9 Bercak coklat pada padi
